@@ -10,6 +10,6 @@ Use Java 21 and NeoForge 21.1.259 on Minecraft 1.21.1. Place the JAR in the mods
 
 ## Alpha testing
 
-On a dedicated server, a simulated player passed the four-block distance check only with the port installed. The near check passed in both runs. A stone block above the bed position triggered the obstruction check in both runs. Client gameplay and multiplayer connections have not been tested.
+At four blocks, the dedicated server rejected sleep with TOO_FAR_AWAY without the port. With the Alpha 1 JAR, the simulated player entered sleep at night on an unobstructed bed. Daytime returned NOT_POSSIBLE_NOW and a stone block above the bed returned OBSTRUCTED. This test called ServerPlayer.startSleepInBed directly. Client interaction and multiplayer connections have not been tested.
 
 AI assisted with the NeoForge port, testing and documentation.
