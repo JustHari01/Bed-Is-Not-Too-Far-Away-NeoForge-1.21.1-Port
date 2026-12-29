@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="bedisnottoofaraway"
+version="0.0.1+1.21.1-unofficial.1"
+displayName="Bed Is Not Too Far Away (UNOFFICIAL)"
+authors="Natanaelel (Natte), JustHari01 (port)"
+description="Skip the extra bed distance check after interacting with a bed."
+logoFile="assets/bedisnottoofaraway/icon.png"
+[[mixins]]
+config="bedisnottoofaraway.mixins.json"
+[[dependencies.bedisnottoofaraway]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+[[dependencies.bedisnottoofaraway]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.259,21.2)"
