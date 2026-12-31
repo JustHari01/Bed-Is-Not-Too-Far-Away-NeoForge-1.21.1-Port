@@ -8,8 +8,7 @@ When you can interact with a bed, the server skips the additional distance check
 
 Use Java 21 and NeoForge 21.1.259 on Minecraft 1.21.1. Place the JAR in the mods folder of the server or singleplayer instance. Build from source with `./gradlew jar`.
 
-## Alpha testing
+## Verification
 
 At four blocks, the dedicated server rejected sleep with TOO_FAR_AWAY without the port. With the Alpha 1 JAR, the simulated player entered sleep at night on an unobstructed bed. Daytime returned NOT_POSSIBLE_NOW and a stone block above the bed returned OBSTRUCTED. This test called ServerPlayer.startSleepInBed directly. Client interaction and multiplayer connections have not been tested.
 
-AI assisted with the NeoForge port, testing and documentation.
